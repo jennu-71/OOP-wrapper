@@ -78,7 +78,7 @@ while True:
 
     match choice:
         case 1:
-            name = input("Enter name: ")
+            name = input("\nEnter name: ")
             age = int(input("Enter Age: "))
 
             person = Person(name,age)
@@ -86,8 +86,10 @@ while True:
 
             print(f"\nPerson created with name: {name} and age: {age}")
 
+            print("\n--- Choose another operation ---")
+
         case 2:
-            name = input("Enter name: ")
+            name = input("\nEnter name: ")
             age = int(input("Enter Age: "))
             employee_id = input("Enter Employee ID: ")
             salary = float(input("Enter Salary: "))
@@ -97,8 +99,10 @@ while True:
 
             print(f"\nEmployee created with name: {name}, age: {age}, ID: {employee_id}, and salary: ${salary}.")
 
+            print("\n--- Choose another operation ---")
+
         case 3:
-            name = input("Enter name: ")
+            name = input("\nEnter name: ")
             age = int(input("Enter Age: "))
             employee_id = input("Enter Employee ID: ")
             salary = float(input("Enter Salary: "))
@@ -108,6 +112,8 @@ while True:
             employees.append(manager)
 
             print(f"\nManager created with name: {name}, age: {age}, ID: {employee_id}, salary: ${salary}, and department: {department}")
+
+            print("\n--- Choose another operation ---")
 
         case 4:
             if len(employees) == 0:
@@ -143,6 +149,7 @@ while True:
                     case _:
                         print("Invalid choice. Please enter valid choice!")
 
+                print("\n--- Choose another operation ---")
 
         case 5:
             print("\nExiting the system. All resources have been freed.\n")
